@@ -566,7 +566,7 @@
       "name": "TEST",
       "type": 3,
       "api": "csp_XBPQ",
-      "ext":  "./lib/两个BT.json",
+      "ext":  "./lib/test.json",
       "jar":"./jar/HCCX.jar"
     }
   ],
