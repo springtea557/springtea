@@ -522,8 +522,16 @@
       "jar":  "./jar/HCCX.jar"
     },
      {
+      "key": "XBPQ_稀饭",
+      "name": "📽稀饭(XBPQ)",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext":  "./lib/稀饭影视.json",
+      "jar":  "./jar/HCCX.jar"
+    },
+     {
       "key": "XBPQ_539",
-      "name": "🎗539(XBPQ)",
+      "name": "📽539(XBPQ)",
       "type": 3,
       "api": "csp_XBPQ",
       "ext":  "./lib/539影视.json",
@@ -531,7 +539,7 @@
     },
     {
       "key": "XBPQ_937",
-      "name": "⚜937(XBPQ)",
+      "name": "📽937(XBPQ)",
       "type": 3,
       "api": "csp_XBPQ",
       "ext":  "./lib/937影院.json",
@@ -539,7 +547,7 @@
     },
     {
       "key": "XBPQ_片吧",
-      "name": "🎐片吧(XBPQ)",
+      "name": "📽片吧(XBPQ)",
       "type": 3,
       "api": "csp_XBPQ",
       "ext":  "./lib/片吧影院.json",
@@ -547,7 +555,7 @@
     },
     {
       "key": "XBPQ_千千",
-      "name": "🎏千千(XBPQ)",
+      "name": "📽千千(XBPQ)",
       "type": 3,
       "api": "csp_XBPQ",
       "ext":  "./lib/千千影視.json",
@@ -555,7 +563,7 @@
     },
     {
       "key": "XBPQ_五五短剧",
-      "name": "🍒五五短剧(XBPQ)",
+      "name": "📽五五短剧(XBPQ)",
       "type": 3,
       "api": "csp_XBPQ",
       "ext":  "./lib/五五短剧.json",
